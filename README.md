@@ -1,0 +1,4 @@
+# Investigación UNT en cifras
+Aplicación Streamlit. Descomprimir el ZIP y subir app.py, requirements.txt y la carpeta data al repositorio GitHub (en la raíz). No subir solo el ZIP. En https://share.streamlit.io/ crear una app desde GitHub, seleccionar el repositorio dashboard-investigacion-unt, rama main y archivo app.py. GitHub Pages no ejecuta Python. Para ejecución local: pip install -r requirements.txt y streamlit run app.py.
+
+El paquete contiene títulos, códigos, estados y conteos de proyectos, no nombres de participantes. Verificar autorización institucional de difusión y la discrepancia RENACYT antes de publicar. No hay padrón de docentes investigadores UNT independiente en las fuentes. Laboratorios sin año informado. Se conserva un proyecto por bloque de origen, contrastado con la hoja Verificación.
