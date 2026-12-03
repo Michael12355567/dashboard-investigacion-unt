@@ -13,3 +13,6 @@ Reemplazar `index.html` y `app.py` en la raíz del repositorio existente. Stream
 - Temas sugeridos: análisis exploratorio TF-IDF + NMF de títulos, 12 componentes; asignación con peso relativo ≥35%; los restantes quedan en temas diversos. Las etiquetas son orientativas y no equivalen a líneas oficiales. Se conservan las sugerencias de proyectos relacionados de la versión anterior.
 
 Los totales de RENACYT y docentes investigadores UNT corresponden a indicadores distintos y no se deben sumar. Los datos deben contar con autorización institucional para difusión.
+
+## Perfil por facultad
+Sustituye el comparador. Permite seleccionar una facultad y el año de proyectos; muestra los cuatro indicadores con sus respectivos periodos, las series históricas disponibles y la descarga de una ficha Excel integrada. No establece rankings ni suma indicadores distintos.
